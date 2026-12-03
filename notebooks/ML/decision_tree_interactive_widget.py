@@ -10,7 +10,7 @@
 #
 # A minimal classification tree (Gini criterion), watched line by line with the
 # wigglystuff StateViewer, then compared with scikit-learn: same tree, same probabilities.
-# Open with: uvx marimo edit --sandbox notebooks/gini_tree_states.py
+# Open with: uvx marimo edit --sandbox notebooks/ML/decision_tree_interactive_widget.py
 
 import marimo
 
